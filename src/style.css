@@ -1,0 +1,109 @@
+@font-face {
+  font-family: "KakaoBigSans";
+  src: url("../fonts/KakaoBigSans-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "KakaoBigSans", sans-serif;
+}
+
+.container {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 35px;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.search-input {
+  background-color: #f9f7fe;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  width: 300px;
+  padding: 15px 20px;
+}
+
+.search-btn {
+  margin-left: 5px;
+  background-color: #20d760;
+  border: none;
+  border-radius: 6px;
+  padding: 15px 20px;
+  color: white;
+}
+
+.search-btn:hover {
+  cursor: pointer;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+#dark-mode {
+  /*margin-left: 20px;*/
+  margin: 20px 20px 0 0;
+  font-size: 25px;
+}
+
+.theme {
+  margin-left: 5px;
+}
+
+#dark-mode:hover {
+  cursor: pointer;
+}
+
+.artist-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px auto;
+  padding: 0;
+  cursor: pointer;
+}
+
+figure {
+  padding: 5px;
+  max-width: 305px;
+}
+
+.artist-card {
+  width: 290px;
+  height: 350px;
+  /*margin: 15px;*/
+}
+
+.artists:hover {
+  opacity: 0.5;
+  transition-timing-function: ease-in;
+  transition: 0.2s;
+  color: black;
+}
+
+/*.artist-card:hover {
+  opacity: 10%;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}*/
+
+figcaption {
+  background-color: #222222;
+  color: white;
+  padding: 1px;
+  text-align: center;
+}

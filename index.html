@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <title>Spotify Artist Search API</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="header-container">
+      <header>
+        <span id="dark-mode">
+          <span class="theme">🌙</span>
+        </span>
+        <h1>Spotify Artist Search API</h1>
+      </header>
+    </div>
+    <div class="container">
+      <div class="search-container">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Search for an artist..."
+        />
+        <input type="submit" class="search-btn" value="Search" />
+      </div>
+    </div>
+    <div class="artist-container">
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/bobby-ikon.jpg"
+            alt="bobby-ikon"
+            title="Bobby - Ikon"
+            class="artist-card artists"
+          />
+        </a>
+        <figcaption>
+          <h3 class="overlay">Bobby - Ikon</h3>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/june-ikon.jpg"
+            alt="june-ikon"
+            class="artist-card artists"
+          />
+        </a>
+        <figcaption>
+          <h3 class="overylay">June - Ikon</h3>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/jisoo-blackpink.png"
+            alt="jisoo-blackpink"
+            class="artist-card artists"
+          />
+        </a>
+        <figcaption>
+          <h3 class="overlay">Jisoo - Blackpink</h3>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/jennie-blackpink.webp"
+            alt="jennie-blackpink"
+            class="artist-card artists"
+          />
+        </a>
+
+        <figcaption>
+          <h3>Jennie - Blackpink</h3>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/rose-blackpink.webp"
+            alt="rose-blackpink"
+            class="artist-card artists"
+          />
+        </a>
+        <figcaption>
+          <h3 class="overlay">Rosé - Blackpink</h3>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <a href="#">
+          <img
+            src="./imgs/yoonchae.jpg"
+            alt="yoonchae-katseye"
+            class="artist-card artists"
+          />
+        </a>
+        <figcaption>
+          <h3 class="overlay">Yoonchae - katseye</h3>
+        </figcaption>
+      </figure>
+    </div>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
