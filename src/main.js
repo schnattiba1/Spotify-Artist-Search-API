@@ -1,3 +1,4 @@
+// Display dark mode
 function displayDarkMode() {
   let body = document.querySelector("body");
   body.classList.toggle("dark-mode");

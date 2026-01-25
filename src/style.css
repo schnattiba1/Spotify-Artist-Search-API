@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
 @font-face {
   font-family: "KakaoBigSans";
   src: url("../fonts/KakaoBigSans-Regular.ttf") format("truetype");
@@ -5,20 +7,21 @@
   font-style: normal;
 }
 
-body {
-  font-family: "KakaoBigSans", sans-serif;
-}
-
-.container {
+* {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
 }
 
+/*body {
+  font-family: "KakaoBigSans", sans-serif;
+}*/
+
 h1 {
   text-align: center;
   font-size: 35px;
   margin-bottom: 35px;
+  font-family: "KakaoBigSans", sans-serif;
 }
 
 .search-container {
@@ -49,61 +52,73 @@ h1 {
   cursor: pointer;
 }
 
+header {
+  margin-top: 30px;
+  margin-left: 80px;
+}
+
 .dark-mode {
   background-color: #121212;
   color: white;
 }
 
-#dark-mode {
-  /*margin-left: 20px;*/
-  margin: 20px 20px 0 0;
-  font-size: 25px;
-}
-
 .theme {
-  margin-left: 5px;
+  font-size: 44px;
 }
 
-#dark-mode:hover {
+.theme:hover {
   cursor: pointer;
+  user-select: none;
 }
 
-.artist-container {
+.card-container {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  margin: 20px auto;
-  padding: 0;
-  cursor: pointer;
-}
-
-figure {
-  padding: 5px;
-  max-width: 305px;
-}
-
-.artist-card {
-  width: 290px;
-  height: 350px;
-  /*margin: 15px;*/
-}
-
-.artists:hover {
-  opacity: 0.5;
-  transition-timing-function: ease-in;
-  transition: 0.2s;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin-top: 30px;
   color: black;
+
+  /* Fonts */
+  font-family: "Raleway", sans-serif;
+  font-weight: 100;
 }
 
-/*.artist-card:hover {
-  opacity: 10%;
-  transition: opacity 0.3s ease;
-  cursor: pointer;
-}*/
+.card-container h2,
+h3 {
+  font-weight: 400;
+}
 
-figcaption {
-  background-color: #222222;
-  color: white;
-  padding: 1px;
-  text-align: center;
+.bold-text {
+  font-weight: 600;
+}
+
+.card {
+  width: 325px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  margin: 15px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 16px;
+}
+
+.card-info h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
 }

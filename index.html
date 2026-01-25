@@ -8,14 +8,12 @@
     <link rel="stylesheet" href="./src/style.css" />
   </head>
   <body>
-    <div class="header-container">
-      <header>
-        <span id="dark-mode">
-          <span class="theme">🌙</span>
-        </span>
-        <h1>Spotify Artist Search API</h1>
-      </header>
-    </div>
+    <header>
+      <span id="dark-mode">
+        <span class="theme">🌙</span>
+      </span>
+    </header>
+    <h1>Spotify Artist Search API</h1>
     <div class="container">
       <div class="search-container">
         <input
@@ -26,85 +24,74 @@
         <input type="submit" class="search-btn" value="Search" />
       </div>
     </div>
-    <div class="artist-container">
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/bobby-ikon.jpg"
-            alt="bobby-ikon"
-            title="Bobby - Ikon"
-            class="artist-card artists"
-          />
-        </a>
-        <figcaption>
-          <h3 class="overlay">Bobby - Ikon</h3>
-        </figcaption>
-      </figure>
 
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/june-ikon.jpg"
-            alt="june-ikon"
-            class="artist-card artists"
-          />
-        </a>
-        <figcaption>
-          <h3 class="overylay">June - Ikon</h3>
-        </figcaption>
-      </figure>
+    <!-- Card container for displaying artist information -->
+    <div class="card-container">
+      <div class="card">
+        <img src="./imgs/june-ikon.jpg" alt="June Ikon" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> June</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
 
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/jisoo-blackpink.png"
-            alt="jisoo-blackpink"
-            class="artist-card artists"
-          />
-        </a>
-        <figcaption>
-          <h3 class="overlay">Jisoo - Blackpink</h3>
-        </figcaption>
-      </figure>
+      <div class="card">
+        <img src="./imgs/bobby-ikon.jpg" alt="Bobby Ikon" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> Bobby</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
 
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/jennie-blackpink.webp"
-            alt="jennie-blackpink"
-            class="artist-card artists"
-          />
-        </a>
+      <div class="card">
+        <img src="./imgs/jennie-blackpink.webp" alt="Jennie Blackpink" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> Jennie</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
 
-        <figcaption>
-          <h3>Jennie - Blackpink</h3>
-        </figcaption>
-      </figure>
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/rose-blackpink.webp"
-            alt="rose-blackpink"
-            class="artist-card artists"
-          />
-        </a>
-        <figcaption>
-          <h3 class="overlay">Rosé - Blackpink</h3>
-        </figcaption>
-      </figure>
+      <div class="card">
+        <img src="./imgs/jisoo-blackpink.png" alt="Jisoo Blackpink" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> Jisoo</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
 
-      <figure>
-        <a href="#">
-          <img
-            src="./imgs/yoonchae.jpg"
-            alt="yoonchae-katseye"
-            class="artist-card artists"
-          />
-        </a>
-        <figcaption>
-          <h3 class="overlay">Yoonchae - katseye</h3>
-        </figcaption>
-      </figure>
+      <div class="card">
+        <img src="./imgs/rose-blackpink.webp" alt="Rose Blackpink" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> Rose</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./imgs/yoonchae.jpg" alt="Yoonchae" />
+        <div class="card-info">
+          <h2><span class="bold-text">Name:</span> Yoonchae</h2>
+          <br />
+          <h3><span class="bold-text">Nationality:</span> South Korea</h3>
+          <br />
+          <h3><span class="bold-text">Listeners per month:</span> 1,000,000</h3>
+        </div>
+      </div>
     </div>
     <script src="./src/main.js"></script>
   </body>
